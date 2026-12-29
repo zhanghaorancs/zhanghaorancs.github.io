@@ -24,6 +24,7 @@ My research interest includes Edge AI, Distributed machine learning, Federated L
 I am open to academic collaborations and welcome discussions concerning potential research partner ships.
 
 # 🔥 News
+- *2026.11*: One paper **FedAPT** about **Personalized Federated Learning** has been accepted by **Future Generation Computer Systems (FGCS)**.
 - *2026.04*: One survey about **Federated Learning and Large Language Models** has been accepted by **CMC**.
 - *2026.03*: Invited to be the program committee of IIDS ACBC 2026 (Application and Challenges of Blockchain Technology in Cross-Border Data Security: Practices and Prospects).
 - *2024.12*: &nbsp;🎉🎉 Our paper **Fedeval** has been accepted by **ACM Transactions on Sensor Networks(TOSN)**.
@@ -31,6 +32,7 @@ I am open to academic collaborations and welcome discussions concerning potentia
 - *2023.12*: &nbsp;🎉🎉 One survey about **Decentralized Federated Learning based on Blockchain** has been accepted by **Computer Communications**.
 
 # 📝 Publications 
+- [Adaptive Personalized Federated Learning Method based on Layer Awareness]([https://www.sciencedirect.com/science/article/pii/S0167739X26005844]), **Haoran Zhang**, Shan Jiang, Jie Yangu,  Shichang Xuan, **Future Generation Computer Systems(FGCS)**
 - [When Federated Learning Meets Large Language Models: Taxonomy, Challenges, and Opportunities]([https://dl.acm.org/doi/abs/10.1145/3703631](https://www.techscience.com/cmc/online/detail/26761)), Shan Jiang, Wenxin You, **Haoran Zhang**, Shichang Xuan,, Jiaxing Shen, **Computers, Materials &Continua(CMC)**
 - [Fedeval: Defending Against Lazybone Attack via Multi-dimension Evaluation in Federated Learning](https://dl.acm.org/doi/abs/10.1145/3703631), Hao Wang, **Haoran Zhang**, Lu Wang, Shichang Xuan, Qian Zhang, **ACM Transactions on Sensor Networks(TOSN) (CCF B)**
 - [Decentralized Federated Learning based on Blockchain: Concepts, Framework, and Challenges](https://www.sciencedirect.com/science/article/pii/S0140366423004851), **Haoran Zhang**, Shan Jiang, Shichang Xuan, **Computer Communications**
